@@ -83,7 +83,7 @@ type Config struct {
 const DefaultImageRepository = "ghcr.io/usa-reddragon/restic"
 
 // DefaultImage is the backup image the operator runs by default.
-const DefaultImage = "ghcr.io/usa-reddragon/restic:0.20.0@sha256:a4d41ed68652f330ea29f7c246abf29e7dc3a86ee729646c8e880e0a9a826e67"
+const DefaultImage = "ghcr.io/usa-reddragon/restic:0.20.0@sha256:c731bb6db86ff285cfa3161f8ae0e5a32fdc360f361d865867c4e4c93670e962"
 
 // DefaultConfig returns the configuration the operator runs with when no flags are set.
 func DefaultConfig() Config {
