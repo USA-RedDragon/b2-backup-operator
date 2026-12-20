@@ -449,7 +449,9 @@ func lastLines(s string, n int) string {
 
 func (p *sessionPod) Close() {
 	p.cancel()
-	<-p.done
+	if err := <-p.done; err != nil && !errors.Is(err, context.Canceled) {
+		ctrllog.Log.Error(err, "Close TUI session pod", "pod", p.name)
+	}
 }
 
 // OpenPod starts the idle restic pod b2bk snapshots and b2bk restore --to
